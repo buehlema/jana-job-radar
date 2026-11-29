@@ -559,11 +559,11 @@
   },
   "https://jobs.adidas-group.com/job/Herzogenaurach-INTERNSHIP-ATHLETE-SERVICING-%28MFD%29-BY/1253314901": {
     "first_seen": "2026-10-04",
-    "last_seen": "2026-11-05",
+    "last_seen": "2026-11-29",
     "org": "adidas",
-    "role": "Internship Athlete Servicing (m/f/d)",
+    "role": "Internship Athlete Servicing (m/w/d)",
     "url": "https://jobs.adidas-group.com/job/Herzogenaurach-INTERNSHIP-ATHLETE-SERVICING-%28MFD%29-BY/1253314901",
-    "ort": "Herzogenaurach, DE",
+    "ort": "Herzogenaurach, Deutschland",
     "status": "ungeprüft"
   },
   "https://www.campus-career.ch/jobs/details/?no_cache=1&tx_campusjobs_jobsearch%5Bcontroller%5D=Job&tx_campusjobs_jobsearch%5Baction%5D=detail": {
@@ -820,11 +820,11 @@
   },
   "https://jobs.b2venture.vc/companies/onward-medical/jobs/91815478-clinical-science-engineering-intern": {
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-29",
     "org": "ONWARD Medical",
-    "role": "Clinical Science Engineering Intern (klinische Studien, Rückenmarkstimulation)",
+    "role": "Clinical Science Engineering Intern",
     "url": "https://jobs.b2venture.vc/companies/onward-medical/jobs/91815478-clinical-science-engineering-intern",
-    "ort": "Lausanne / Eindhoven",
+    "ort": "Lausanne, Schweiz",
     "status": "ungeprüft"
   },
   "https://www.jobup.ch/en/jobs/detail/1a686ed1-2af3-4fa0-8e2f-4f2b890ea734": {
@@ -1009,9 +1009,9 @@
   },
   "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf": {
     "first_seen": "2026-10-23",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-11-29",
     "org": "Swiss Olympic",
-    "role": "Praktikum Swiss Olympic Team 80-100% (ab Okt. 2026)",
+    "role": "Praktikum Swiss Olympic Team (SOT)",
     "url": "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf",
     "ort": "Ittigen, Schweiz",
     "status": "ungeprüft"
@@ -1270,11 +1270,11 @@
   },
   "https://about.puma.com/en/jobs/junior-manager-research-sport-science-innovation-apparel-r37226": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-11-29",
     "org": "PUMA",
     "role": "Junior Manager Research & Sport Science Innovation Apparel",
     "url": "https://about.puma.com/en/jobs/junior-manager-research-sport-science-innovation-apparel-r37226",
-    "ort": "Herzogenaurach, Deutschland",
+    "ort": "Herzogenaurach, Deutschland (Standort unklar)",
     "status": "ungeprüft"
   },
   "https://job-boards.greenhouse.io/onrunning/jobs/7908053": {
@@ -1306,9 +1306,9 @@
   },
   "https://mynejo.com/job/internship-sport-science-diagnostics~d77fab57-09ba-45d8-a283-809512f9d271": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-11-29",
     "org": "Red Bull Athlete Performance Center",
-    "role": "Internship Sport Science & Diagnostics (m/w/x)",
+    "role": "Internship Sport Science & Diagnostics",
     "url": "https://mynejo.com/job/internship-sport-science-diagnostics~d77fab57-09ba-45d8-a283-809512f9d271",
     "ort": "Thalgau, Österreich",
     "status": "ungeprüft"
@@ -1522,11 +1522,11 @@
   },
   "https://jobs.smartrecruiters.com/MindMaze/743999703743113-clinical-research-associate": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "org": "MindMaze",
-    "role": "Clinical Research Associate (Multicenter-Studie CHUV/HUG)",
+    "role": "Clinical Research Associate (Multicenter-Studie Lausanne/Genf)",
     "url": "https://jobs.smartrecruiters.com/MindMaze/743999703743113-clinical-research-associate",
-    "ort": "Lausanne/Genève, CH",
+    "ort": "Lausanne, Schweiz",
     "status": "ungeprüft"
   },
   "https://jobs.smartrecruiters.com/MindMaze/743999650948501-clinical-project-associate": {
@@ -1536,6 +1536,33 @@
     "role": "Clinical Project Associate",
     "url": "https://jobs.smartrecruiters.com/MindMaze/743999650948501-clinical-project-associate",
     "ort": "Lausanne, CH",
+    "status": "ungeprüft"
+  },
+  "https://www.jobs.ch/en/vacancies/detail/cbb62332-4615-4fa0-8c1b-2fa4c8aec86c": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "org": "BASPO",
+    "role": "Leiter/-in Ausbildung J+S-Sportarten, Schwerpunkt Wasser- und Zielsport",
+    "url": "https://www.jobs.ch/en/vacancies/detail/cbb62332-4615-4fa0-8c1b-2fa4c8aec86c",
+    "ort": "Magglingen, Schweiz",
+    "status": "ungeprüft"
+  },
+  "https://jobs.balgrist.ch/job-vacancies/research-engineer-scientist-biomechanics-biomaterials-w-m-d-80/12e20038-c945-4f94-a3ac-32ea194ba960": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "org": "Universitätsklinik Balgrist",
+    "role": "Research Engineer/Scientist (Biomechanics & Biomaterials) 80-100%",
+    "url": "https://jobs.balgrist.ch/job-vacancies/research-engineer-scientist-biomechanics-biomaterials-w-m-d-80/12e20038-c945-4f94-a3ac-32ea194ba960",
+    "ort": "Zürich, Schweiz",
+    "status": "ungeprüft"
+  },
+  "https://en.wizbii.com/company/adidas-group/job/assistant-sports-scientist-m-f": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "org": "adidas",
+    "role": "Assistant Sports Scientist (befristet, Future Sport Science Team)",
+    "url": "https://en.wizbii.com/company/adidas-group/job/assistant-sports-scientist-m-f",
+    "ort": "Herzogenaurach, Deutschland",
     "status": "ungeprüft"
   }
 }
