@@ -676,11 +676,11 @@
   },
   "https://www.jobup.ch/en/jobs/detail/36d79c1e-6af5-4ce3-8c27-8cf17c118007": {
     "first_seen": "2026-10-06",
-    "last_seen": "2026-11-08",
-    "org": "Universitätsklinik Balgrist",
-    "role": "Laborant/in für klinische Bewegungsanalyse (60-80%)",
+    "last_seen": "2026-12-05",
+    "org": "Balgrist Campus / Swiss Center for Movement Analysis",
+    "role": "Laborantin/Laborant für klinische Bewegungsanalyse (w/m/d) 60-80%",
     "url": "https://www.jobup.ch/en/jobs/detail/36d79c1e-6af5-4ce3-8c27-8cf17c118007",
-    "ort": "Zürich, CH",
+    "ort": "Zürich, Schweiz",
     "status": "ungeprüft"
   },
   "https://www.jobup.ch/en/jobs/detail/0a45882c-7f33-47f2-bdd8-fecf721d51cf": {
@@ -712,8 +712,8 @@
   },
   "https://www.ehsm.admin.ch/en/internship-sports-physiology": {
     "first_seen": "2026-10-06",
-    "last_seen": "2026-12-02",
-    "org": "EHSM/BASPO Magglingen",
+    "last_seen": "2026-12-05",
+    "org": "BASPO / EHSM Magglingen",
     "role": "Praktikum Sportphysiologie",
     "url": "https://www.ehsm.admin.ch/en/internship-sports-physiology",
     "ort": "Magglingen, Schweiz",
@@ -1009,9 +1009,9 @@
   },
   "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf": {
     "first_seen": "2026-10-23",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-05",
     "org": "Swiss Olympic",
-    "role": "Praktikum Swiss Olympic Team (SOT), 80-100%",
+    "role": "Praktikum Swiss Olympic Team (80-100%)",
     "url": "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf",
     "ort": "Ittigen, Schweiz",
     "status": "ungeprüft"
@@ -1333,11 +1333,11 @@
   },
   "https://www.ehsm.admin.ch/en/internships-in-monitoring-and-evaluation": {
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-12-05",
     "org": "BASPO / EHSM Magglingen",
-    "role": "Internships in Monitoring and Evaluation",
+    "role": "Praktikum Monitoring & Evaluation",
     "url": "https://www.ehsm.admin.ch/en/internships-in-monitoring-and-evaluation",
-    "ort": "Magglingen, CH",
+    "ort": "Magglingen, Schweiz",
     "status": "ungeprüft"
   },
   "https://jobup.ch/en/jobs/detail/e7bb6707-ebcb-4695-a9ef-24b5eb3af7a6": {
@@ -1351,9 +1351,9 @@
   },
   "https://jobs.redbull.com": {
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-01",
-    "org": "Red Bull Athlete Performance Center Thalgau",
-    "role": "Internship Sport Science & Diagnostics",
+    "last_seen": "2026-12-05",
+    "org": "Red Bull Athletic Performance Center Thalgau",
+    "role": "Praktikum Sport Science & Diagnostics",
     "url": "https://jobs.redbull.com",
     "ort": "Thalgau, Österreich",
     "status": "ungeprüft"
@@ -1576,9 +1576,9 @@
   },
   "https://www.jobup.ch/en/jobs/detail/d276ccff-0bcd-4ed5-9035-fd20c53fe702": {
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-04",
-    "org": "Universitätsklinik Balgrist / Zentrum für Prävention und Sportmedizin",
-    "role": "Bewegungswissenschaftler/in – Leistungsdiagnostik Sport- und Arbeitsmedizin 80%",
+    "last_seen": "2026-12-05",
+    "org": "Universitätsklinik Balgrist",
+    "role": "Bewegungswissenschaftler/in / Leistungsdiagnostik Sport- und Arbeitsmedizin (80%)",
     "url": "https://www.jobup.ch/en/jobs/detail/d276ccff-0bcd-4ed5-9035-fd20c53fe702",
     "ort": "Zürich, Schweiz",
     "status": "ungeprüft"
@@ -1653,6 +1653,42 @@
     "role": "Stellenausschreibungen (Portal) – u.a. Trainingswissenschaft",
     "url": "https://www.sport-iat.de",
     "ort": "Leipzig, Deutschland",
+    "status": "ungeprüft"
+  },
+  "https://www.jobup.ch/en/jobs/detail/96d45d9e-5688-4b8c-950e-8f4814d351a0": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "org": "Universitätsklinik Balgrist",
+    "role": "Clinical Research Assistant (w/m/d) 80-100%",
+    "url": "https://www.jobup.ch/en/jobs/detail/96d45d9e-5688-4b8c-950e-8f4814d351a0",
+    "ort": "Zürich, Schweiz",
+    "status": "ungeprüft"
+  },
+  "https://www.jobup.ch/en/jobs/detail/a8989807-fcaf-4b84-acb1-90cffe6717d5": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "org": "Rehaklinik Bellikon",
+    "role": "Movement Scientist",
+    "url": "https://www.jobup.ch/en/jobs/detail/a8989807-fcaf-4b84-acb1-90cffe6717d5",
+    "ort": "Bellikon, Schweiz",
+    "status": "ungeprüft"
+  },
+  "https://www.jobs.ch/en/vacancies/detail/e4b3f57b-7d47-41f8-9198-770946194865": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "org": "Schweizer Paraplegiker-Zentrum Nottwil",
+    "role": "Praktikant*in Sporttherapie (ab 1.1.2026)",
+    "url": "https://www.jobs.ch/en/vacancies/detail/e4b3f57b-7d47-41f8-9198-770946194865",
+    "ort": "Nottwil, Schweiz",
+    "status": "ungeprüft"
+  },
+  "https://www.jobs.ch/de/stellenangebote/detail/22177f7f-cf00-4186-9110-8d87dddc5914": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "org": "Swiss Olympic / Sportorganisationen",
+    "role": "Hochschulpraktikant/in Sportorganisationen",
+    "url": "https://www.jobs.ch/de/stellenangebote/detail/22177f7f-cf00-4186-9110-8d87dddc5914",
+    "ort": "Ittigen, Schweiz",
     "status": "ungeprüft"
   }
 }
