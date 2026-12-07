@@ -703,11 +703,11 @@
   },
   "https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Praktikant_Sporttherapie_Schulthess_Klinik_2026.pdf": {
     "first_seen": "2026-10-06",
-    "last_seen": "2026-11-05",
-    "org": "Schulthess Klinik (Swiss Olympic Medical Center)",
-    "role": "Praktikant/in Sporttherapie 2026",
+    "last_seen": "2026-12-07",
+    "org": "Schulthess Klinik",
+    "role": "Praktikant Sporttherapie",
     "url": "https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Praktikant_Sporttherapie_Schulthess_Klinik_2026.pdf",
-    "ort": "Zürich, CH",
+    "ort": "Zürich, Schweiz",
     "status": "ungeprüft"
   },
   "https://www.ehsm.admin.ch/en/internship-sports-physiology": {
@@ -1009,11 +1009,11 @@
   },
   "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf": {
     "first_seen": "2026-10-23",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "org": "Swiss Olympic",
-    "role": "Praktikum Swiss Olympic Team (Olympic Missions / Athlete Hub)",
+    "role": "Praktikum Team Swiss Olympic (80&ndash;100%)",
     "url": "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf",
-    "ort": "Ittigen, CH",
+    "ort": "Ittigen/Bern, Schweiz",
     "status": "ungeprüft"
   },
   "https://www.ehsm.admin.ch/en/sports-psychology-research-internship-on-mental-health": {
@@ -1117,20 +1117,20 @@
   },
   "https://www.jobs.ch/en/vacancies/detail/6fc268f2-0b01-4808-84c1-467822128f43": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-07",
     "org": "REHAB Basel",
-    "role": "Praktikum Sporttherapie 100%",
+    "role": "Praktikant*in Sporttherapie 100%",
     "url": "https://www.jobs.ch/en/vacancies/detail/6fc268f2-0b01-4808-84c1-467822128f43",
     "ort": "Basel, Schweiz",
     "status": "ungeprüft"
   },
   "https://www.ehsm.admin.ch/en/vacancies": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-04",
-    "org": "BASPO / EHSM Magglingen",
-    "role": "Offene Praktika & Stellen (Portal)",
+    "last_seen": "2026-12-07",
+    "org": "BASPO/EHSM Magglingen",
+    "role": "Hochschulpraktikum Sportwissenschaft/Spitzensportförderung",
     "url": "https://www.ehsm.admin.ch/en/vacancies",
-    "ort": "Magglingen, CH",
+    "ort": "Magglingen, Schweiz",
     "status": "ungeprüft"
   },
   "https://www.swiss-ski.ch/fileadmin/user_upload/www.swiss-ski.ch/swiss-ski/verband/jobs/pdf/2025-26/20250507_Stelleninserat_TrainerSnowboardHalfpipe_de.pdf": {
@@ -1707,6 +1707,24 @@
     "role": "Trainingsbetreuung österreichischer Eliteathlet*innen (Portal)",
     "url": "https://www.uibk.ac.at/de/isw/studium/job_offers/",
     "ort": "Innsbruck, AT",
+    "status": "ungeprüft"
+  },
+  "https://jobs.redbull.com/at-de/microsite/internships": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "org": "Red Bull Athlete Performance Center",
+    "role": "Internship Sport Science &amp; Diagnostics",
+    "url": "https://jobs.redbull.com/at-de/microsite/internships",
+    "ort": "Salzburg/Thalgau, Österreich",
+    "status": "ungeprüft"
+  },
+  "https://www.jobup.ch/fr/emplois/detail/5eb4cbbe-4d2b-4df1-b487-325560a21a65/": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "org": "Universitäts-Kinderspital Zürich",
+    "role": "Praktikum Sporttherapie 100%",
+    "url": "https://www.jobup.ch/fr/emplois/detail/5eb4cbbe-4d2b-4df1-b487-325560a21a65/",
+    "ort": "Affoltern am Albis, Schweiz",
     "status": "ungeprüft"
   }
 }
