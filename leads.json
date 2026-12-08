@@ -748,11 +748,11 @@
   },
   "https://about.puma.com/en/jobs/research-sports-science-lab-assistant-temp-r39900": {
     "first_seen": "2026-10-08",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-12-08",
     "org": "PUMA",
-    "role": "Research Sports Science Lab Assistant (temp)",
+    "role": "Research Sports Science Lab Assistant (Temp)",
     "url": "https://about.puma.com/en/jobs/research-sports-science-lab-assistant-temp-r39900",
-    "ort": "Herzogenaurach, Deutschland",
+    "ort": "Boston, US (weit weg, nur als Hinweis)",
     "status": "ungeprüft"
   },
   "https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Stellenausschreibungen/Crossklinik_AusschreibungPraktikumsstelle.pdf": {
@@ -820,11 +820,11 @@
   },
   "https://jobs.b2venture.vc/companies/onward-medical/jobs/91815478-clinical-science-engineering-intern": {
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-08",
     "org": "ONWARD Medical",
     "role": "Clinical Science Engineering Intern",
     "url": "https://jobs.b2venture.vc/companies/onward-medical/jobs/91815478-clinical-science-engineering-intern",
-    "ort": "Lausanne, Schweiz",
+    "ort": "Lausanne, CH / Eindhoven, NL",
     "status": "ungeprüft"
   },
   "https://www.jobup.ch/en/jobs/detail/1a686ed1-2af3-4fa0-8e2f-4f2b890ea734": {
@@ -1090,7 +1090,7 @@
   },
   "https://jobs.ch/en/vacancies/detail/e4b3f57b-7d47-41f8-9198-770946194865": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-08",
     "org": "Schweizer Paraplegiker-Zentrum Nottwil",
     "role": "Praktikant*in Sporttherapie",
     "url": "https://jobs.ch/en/vacancies/detail/e4b3f57b-7d47-41f8-9198-770946194865",
@@ -1108,20 +1108,20 @@
   },
   "https://jobup.ch/en/jobs/detail/d276ccff-0bcd-4ed5-9035-fd20c53fe702": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-08",
     "org": "Universitätsklinik Balgrist",
-    "role": "Bewegungswissenschaftler/in / Leistungsdiagnostik Sport- und Arbeitsmedizin (80%)",
+    "role": "Bewegungswissenschaftler/in / Leistungsdiagnostik Sport- und Arbeitsmedizin 80%",
     "url": "https://jobup.ch/en/jobs/detail/d276ccff-0bcd-4ed5-9035-fd20c53fe702",
-    "ort": "Zürich, Schweiz",
+    "ort": "Zürich, CH",
     "status": "ungeprüft"
   },
   "https://www.jobs.ch/en/vacancies/detail/6fc268f2-0b01-4808-84c1-467822128f43": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "org": "REHAB Basel",
-    "role": "Praktikant*in Sporttherapie 100%",
+    "role": "Praktikum in der Sporttherapie 100%",
     "url": "https://www.jobs.ch/en/vacancies/detail/6fc268f2-0b01-4808-84c1-467822128f43",
-    "ort": "Basel, Schweiz",
+    "ort": "Basel, CH",
     "status": "ungeprüft"
   },
   "https://www.ehsm.admin.ch/en/vacancies": {
@@ -1270,11 +1270,11 @@
   },
   "https://about.puma.com/en/jobs/junior-manager-research-sport-science-innovation-apparel-r37226": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "org": "PUMA",
     "role": "Junior Manager Research & Sport Science Innovation Apparel",
     "url": "https://about.puma.com/en/jobs/junior-manager-research-sport-science-innovation-apparel-r37226",
-    "ort": "Herzogenaurach, Deutschland (Standort unklar)",
+    "ort": "Herzogenaurach, DE",
     "status": "ungeprüft"
   },
   "https://job-boards.greenhouse.io/onrunning/jobs/7908053": {
@@ -1725,6 +1725,33 @@
     "role": "Praktikum Sporttherapie 100%",
     "url": "https://www.jobup.ch/fr/emplois/detail/5eb4cbbe-4d2b-4df1-b487-325560a21a65/",
     "ort": "Affoltern am Albis, Schweiz",
+    "status": "ungeprüft"
+  },
+  "https://jobs.ch/de/stellenangebote/detail/ad1b93d1-dd6d-432f-9b96-d4f76240e9c3": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "org": "REHAB Basel",
+    "role": "Wissenschaftliche Mitarbeit an Schnittstelle Therapie/Bewegung/Sport (auch ohne PhD)",
+    "url": "https://jobs.ch/de/stellenangebote/detail/ad1b93d1-dd6d-432f-9b96-d4f76240e9c3",
+    "ort": "Basel, CH",
+    "status": "ungeprüft"
+  },
+  "https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Manager-Concept-Testing-Running-FTW-%28mfd%29-%28temp_-until-July-2026%29-BY/1240429101": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "org": "adidas",
+    "role": "Assistant Manager Concept Testing – Running Footwear (befristet bis 07/2026)",
+    "url": "https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Manager-Concept-Testing-Running-FTW-%28mfd%29-%28temp_-until-July-2026%29-BY/1240429101",
+    "ort": "Herzogenaurach, DE",
+    "status": "ungeprüft"
+  },
+  "https://www.uibk.ac.at/de/isw/studium/job_offers/nachwuchsleistungssport-tirol/": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "org": "Universität Innsbruck (ISW) – Nachwuchsleistungssport Tirol",
+    "role": "Sportkoordinator:in Nachwuchsleistungssport-Unterstufe (20–40 Wstd., ab Schuljahr 2026/27)",
+    "url": "https://www.uibk.ac.at/de/isw/studium/job_offers/nachwuchsleistungssport-tirol/",
+    "ort": "Innsbruck, AT",
     "status": "ungeprüft"
   }
 }
