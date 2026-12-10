@@ -541,8 +541,8 @@
   },
   "https://www.ostjob.ch/job/praktikant-in-sporttherapie-m-w-a-100/1085847": {
     "first_seen": "2026-10-04",
-    "last_seen": "2026-11-05",
-    "org": "Kliniken Valens",
+    "last_seen": "2026-12-10",
+    "org": "Kliniken Valens (Zürcher RehaZentren, Klinik Wald)",
     "role": "Praktikant/-in Sporttherapie 100%",
     "url": "https://www.ostjob.ch/job/praktikant-in-sporttherapie-m-w-a-100/1085847",
     "ort": "Wald ZH, CH",
@@ -703,17 +703,17 @@
   },
   "https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Praktikant_Sporttherapie_Schulthess_Klinik_2026.pdf": {
     "first_seen": "2026-10-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-10",
     "org": "Schulthess Klinik",
-    "role": "Praktikant Sporttherapie",
+    "role": "Praktikant/-in Sporttherapie 2026",
     "url": "https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Praktikant_Sporttherapie_Schulthess_Klinik_2026.pdf",
-    "ort": "Zürich, Schweiz",
+    "ort": "Zürich, CH",
     "status": "ungeprüft"
   },
   "https://www.ehsm.admin.ch/en/internship-sports-physiology": {
     "first_seen": "2026-10-06",
-    "last_seen": "2026-12-09",
-    "org": "BASPO/EHSM Magglingen",
+    "last_seen": "2026-12-10",
+    "org": "EHSM / BASPO Magglingen",
     "role": "Internship Sports Physiology",
     "url": "https://www.ehsm.admin.ch/en/internship-sports-physiology",
     "ort": "Magglingen, CH",
@@ -955,9 +955,9 @@
   },
   "https://www.volleyball.ch/_Resources/Persistent/b/d/6/5/bd65e7281945206efe7d8d89623e1e13521ebb41/BVB_PraktikantIn_Athletiktraining_2026_Ausschreibung.pdf": {
     "first_seen": "2026-10-20",
-    "last_seen": "2026-11-05",
-    "org": "Volleyball Schweiz (Beach-Volleyball Nationalteam)",
-    "role": "Praktikant/in Athletiktraining (60-80%, ab 1.10.2026, 6-12 Monate)",
+    "last_seen": "2026-12-10",
+    "org": "Volleyball Schweiz",
+    "role": "Praktikant/-in Athletiktraining 2026 (ab 01.10.2026)",
     "url": "https://www.volleyball.ch/_Resources/Persistent/b/d/6/5/bd65e7281945206efe7d8d89623e1e13521ebb41/BVB_PraktikantIn_Athletiktraining_2026_Ausschreibung.pdf",
     "ort": "Schweiz",
     "status": "ungeprüft"
@@ -1009,11 +1009,11 @@
   },
   "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf": {
     "first_seen": "2026-10-23",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "org": "Swiss Olympic",
-    "role": "Praktikum Team Swiss Olympic (SOT)",
+    "role": "Praktikant*in Swiss Olympic Team (80-100%)",
     "url": "https://www.swissolympic.ch/dam/jcr:e2c869a1-4d30-40f8-91f4-c6e184e93889/260604_Stelleninserat_Praktikum_SOT%20(DE).pdf",
-    "ort": "Ittigen/Bern, Schweiz",
+    "ort": "Ittigen, CH",
     "status": "ungeprüft"
   },
   "https://www.ehsm.admin.ch/en/sports-psychology-research-internship-on-mental-health": {
@@ -1270,7 +1270,7 @@
   },
   "https://about.puma.com/en/jobs/junior-manager-research-sport-science-innovation-apparel-r37226": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "org": "PUMA",
     "role": "Junior Manager Research & Sport Science Innovation Apparel",
     "url": "https://about.puma.com/en/jobs/junior-manager-research-sport-science-innovation-apparel-r37226",
@@ -1369,11 +1369,11 @@
   },
   "https://www.jobup.ch/en/jobs/detail/b50da520-e812-450e-8b1f-53044c8bcd7b": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-27",
-    "org": "Kliniken Valens (Klinik Gais)",
-    "role": "Praktikant/-in Sport- und Bewegungstherapie (m/w/a)",
+    "last_seen": "2026-12-10",
+    "org": "Kliniken Valens, Klinik Gais",
+    "role": "Praktikant/-in Sport- und Bewegungstherapie 80-100%",
     "url": "https://www.jobup.ch/en/jobs/detail/b50da520-e812-450e-8b1f-53044c8bcd7b",
-    "ort": "Gais AR, Schweiz",
+    "ort": "Gais, CH",
     "status": "ungeprüft"
   },
   "https://www.jobup.ch/en/jobs/detail/7a3e5a36-0237-4302-bfc2-e9e3ddb3ae9e": {
@@ -1450,8 +1450,8 @@
   },
   "https://www.ehsm.admin.ch/en/internship-sports-economics": {
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-24",
-    "org": "BASPO/EHSM Magglingen",
+    "last_seen": "2026-12-10",
+    "org": "EHSM / BASPO Magglingen",
     "role": "Internship Sports Economics",
     "url": "https://www.ehsm.admin.ch/en/internship-sports-economics",
     "ort": "Magglingen, CH",
@@ -1585,7 +1585,7 @@
   },
   "https://www.ehsm.admin.ch/en/internship-sports-psychology": {
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-10",
     "org": "EHSM / BASPO Magglingen",
     "role": "Internship Sports Psychology",
     "url": "https://www.ehsm.admin.ch/en/internship-sports-psychology",
@@ -1752,6 +1752,51 @@
     "role": "Sportkoordinator:in Nachwuchsleistungssport-Unterstufe (20–40 Wstd., ab Schuljahr 2026/27)",
     "url": "https://www.uibk.ac.at/de/isw/studium/job_offers/nachwuchsleistungssport-tirol/",
     "ort": "Innsbruck, AT",
+    "status": "ungeprüft"
+  },
+  "https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Stellenausschreibungen/Ausschreibung_Praktikum_06_2025.pdf": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "org": "Universitätsklinik Balgrist / Swiss Center for Movement Analysis",
+    "role": "Praktikum Bewegungsanalyselabor (Studierende Sport-/Bewegungswissenschaften, ab 3 Mon.)",
+    "url": "https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Stellenausschreibungen/Ausschreibung_Praktikum_06_2025.pdf",
+    "ort": "Zürich, CH",
+    "status": "ungeprüft"
+  },
+  "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/jobs.html": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "org": "Stadt Zürich, Sportamt",
+    "role": "Testleiter/-in sportmotorische Bestandesaufnahme (SMBA) 2026",
+    "url": "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/jobs.html",
+    "ort": "Zürich, CH",
+    "status": "ungeprüft"
+  },
+  "https://jobs.redbull.com/at-de": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "org": "Red Bull Athlete Performance Center Thalgau",
+    "role": "Internship Sport Science & Diagnostics",
+    "url": "https://jobs.redbull.com/at-de",
+    "ort": "Thalgau, AT",
+    "status": "ungeprüft"
+  },
+  "https://jobs.adidas-group.com": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "org": "adidas",
+    "role": "Assistant Manager Concept Testing, Running Footwear (befristet bis 31.07.2026)",
+    "url": "https://jobs.adidas-group.com",
+    "ort": "Herzogenaurach, DE",
+    "status": "ungeprüft"
+  },
+  "https://www.dfb.de/ueber-uns/karriere/jobboerse/8b9283ea-b3bc-4308-b517-e6d9f507d4f4/": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "org": "DFB (Deutscher Fussball-Bund)",
+    "role": "Praktikum Trainer*innen-Entwicklung (ab 01.01.2027)",
+    "url": "https://www.dfb.de/ueber-uns/karriere/jobboerse/8b9283ea-b3bc-4308-b517-e6d9f507d4f4/",
+    "ort": "Frankfurt am Main, DE",
     "status": "ungeprüft"
   }
 }
