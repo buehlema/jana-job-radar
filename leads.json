@@ -676,18 +676,18 @@
   },
   "https://www.jobup.ch/en/jobs/detail/36d79c1e-6af5-4ce3-8c27-8cf17c118007": {
     "first_seen": "2026-10-06",
-    "last_seen": "2026-12-05",
-    "org": "Balgrist Campus / Swiss Center for Movement Analysis",
-    "role": "Laborantin/Laborant für klinische Bewegungsanalyse (w/m/d) 60-80%",
+    "last_seen": "2026-12-12",
+    "org": "Universitätsklinik Balgrist",
+    "role": "Laborant/in für klinische Bewegungsanalyse (w/m/d) 60-80%",
     "url": "https://www.jobup.ch/en/jobs/detail/36d79c1e-6af5-4ce3-8c27-8cf17c118007",
-    "ort": "Zürich, Schweiz",
+    "ort": "Zürich, CH",
     "status": "ungeprüft"
   },
   "https://www.jobup.ch/en/jobs/detail/0a45882c-7f33-47f2-bdd8-fecf721d51cf": {
     "first_seen": "2026-10-06",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-12",
     "org": "Universitätsklinik Balgrist",
-    "role": "Studentische Hilfskraft Sporttherapie und Training (10%, Stundenlohn)",
+    "role": "Studentische Hilfskraft Sporttherapie und Training (w/m/d)",
     "url": "https://www.jobup.ch/en/jobs/detail/0a45882c-7f33-47f2-bdd8-fecf721d51cf",
     "ort": "Zürich, CH",
     "status": "ungeprüft"
@@ -1117,7 +1117,7 @@
   },
   "https://www.jobs.ch/en/vacancies/detail/6fc268f2-0b01-4808-84c1-467822128f43": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "org": "REHAB Basel",
     "role": "Praktikum in der Sporttherapie 100%",
     "url": "https://www.jobs.ch/en/vacancies/detail/6fc268f2-0b01-4808-84c1-467822128f43",
@@ -1666,11 +1666,11 @@
   },
   "https://www.jobup.ch/en/jobs/detail/a8989807-fcaf-4b84-acb1-90cffe6717d5": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-12",
     "org": "Rehaklinik Bellikon",
-    "role": "Movement Scientist",
+    "role": "Movement Scientist, Sportmedizin &amp; Rehabilitation (40-50%)",
     "url": "https://www.jobup.ch/en/jobs/detail/a8989807-fcaf-4b84-acb1-90cffe6717d5",
-    "ort": "Bellikon, Schweiz",
+    "ort": "Bellikon, CH",
     "status": "ungeprüft"
   },
   "https://www.jobs.ch/en/vacancies/detail/e4b3f57b-7d47-41f8-9198-770946194865": {
@@ -1765,7 +1765,7 @@
   },
   "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/jobs.html": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-12",
     "org": "Stadt Zürich, Sportamt",
     "role": "Testleiter/-in sportmotorische Bestandesaufnahme (SMBA) 2026",
     "url": "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/arbeiten-bei-der-stadt/jobs.html",
@@ -1774,16 +1774,16 @@
   },
   "https://jobs.redbull.com/at-de": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-12",
     "org": "Red Bull Athlete Performance Center Thalgau",
-    "role": "Internship Sport Science & Diagnostics",
+    "role": "Internship Sport Science &amp; Diagnostics",
     "url": "https://jobs.redbull.com/at-de",
     "ort": "Thalgau, AT",
     "status": "ungeprüft"
   },
   "https://jobs.adidas-group.com": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-12",
     "org": "adidas",
     "role": "Assistant Manager Concept Testing, Running Footwear (befristet bis 31.07.2026)",
     "url": "https://jobs.adidas-group.com",
@@ -1792,11 +1792,20 @@
   },
   "https://www.dfb.de/ueber-uns/karriere/jobboerse/8b9283ea-b3bc-4308-b517-e6d9f507d4f4/": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-12",
     "org": "DFB (Deutscher Fussball-Bund)",
     "role": "Praktikum Trainer*innen-Entwicklung (ab 01.01.2027)",
     "url": "https://www.dfb.de/ueber-uns/karriere/jobboerse/8b9283ea-b3bc-4308-b517-e6d9f507d4f4/",
     "ort": "Frankfurt am Main, DE",
+    "status": "ungeprüft"
+  },
+  "https://join.com/companies/kinaxioncom/17028100-biomechanics-and-ai-scientist": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "org": "Kinaxion AG",
+    "role": "Biomechanics and AI Scientist (Movement Analysis für Performance &amp; Rehab)",
+    "url": "https://join.com/companies/kinaxioncom/17028100-biomechanics-and-ai-scientist",
+    "ort": "Zürich, CH",
     "status": "ungeprüft"
   }
 }
