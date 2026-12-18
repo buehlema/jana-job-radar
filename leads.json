@@ -811,11 +811,11 @@
   },
   "https://www.oberoejobs.at/jobs/physical-performance-coach,6840": {
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-18",
     "org": "Red Bull Athlete Performance Center",
     "role": "Physical Performance Coach",
     "url": "https://www.oberoejobs.at/jobs/physical-performance-coach,6840",
-    "ort": "Thalgau, Österreich",
+    "ort": "Thalgau, AT",
     "status": "ungeprüft"
   },
   "https://jobs.b2venture.vc/companies/onward-medical/jobs/91815478-clinical-science-engineering-intern": {
@@ -955,11 +955,11 @@
   },
   "https://www.volleyball.ch/_Resources/Persistent/b/d/6/5/bd65e7281945206efe7d8d89623e1e13521ebb41/BVB_PraktikantIn_Athletiktraining_2026_Ausschreibung.pdf": {
     "first_seen": "2026-10-20",
-    "last_seen": "2026-12-11",
-    "org": "Volleyball Schweiz (Swiss Volley)",
-    "role": "Praktikant/in Athletiktraining (ab 01.10.2026, 60–80%)",
+    "last_seen": "2026-12-18",
+    "org": "Volleyball Schweiz",
+    "role": "Praktikant*in Athletiktraining 2026",
     "url": "https://www.volleyball.ch/_Resources/Persistent/b/d/6/5/bd65e7281945206efe7d8d89623e1e13521ebb41/BVB_PraktikantIn_Athletiktraining_2026_Ausschreibung.pdf",
-    "ort": "CH",
+    "ort": "Schweiz",
     "status": "ungeprüft"
   },
   "https://www.workingstudentjobs.de/jobs/adidas-internship-opportunities-footwear-development-m-f-d-f623085b": {
@@ -1126,11 +1126,11 @@
   },
   "https://www.ehsm.admin.ch/en/vacancies": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
-    "org": "BASPO/EHSM Magglingen",
-    "role": "Hochschulpraktikum Sportwissenschaft/Spitzensportförderung",
+    "last_seen": "2026-12-18",
+    "org": "BASPO / EHSM Magglingen",
+    "role": "Offene Stellen (Portal, u.a. Sportphysiologie/Leistungssport)",
     "url": "https://www.ehsm.admin.ch/en/vacancies",
-    "ort": "Magglingen, Schweiz",
+    "ort": "Magglingen, CH",
     "status": "ungeprüft"
   },
   "https://www.swiss-ski.ch/fileadmin/user_upload/www.swiss-ski.ch/swiss-ski/verband/jobs/pdf/2025-26/20250507_Stelleninserat_TrainerSnowboardHalfpipe_de.pdf": {
@@ -1747,9 +1747,9 @@
   },
   "https://www.uibk.ac.at/de/isw/studium/job_offers/nachwuchsleistungssport-tirol/": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
-    "org": "Universität Innsbruck (ISW) – Nachwuchsleistungssport Tirol",
-    "role": "Sportkoordinator:in Nachwuchsleistungssport-Unterstufe (20–40 Wstd., ab Schuljahr 2026/27)",
+    "last_seen": "2026-12-18",
+    "org": "Olympiazentrum Tirol (Universität Innsbruck, Institut für Sportwissenschaft)",
+    "role": "Sportkoordinator:in Nachwuchsleistungssport-Unterstufe (20–40 Wochenstunden, inkl. Sportwissenschaft-Projekte)",
     "url": "https://www.uibk.ac.at/de/isw/studium/job_offers/nachwuchsleistungssport-tirol/",
     "ort": "Innsbruck, AT",
     "status": "ungeprüft"
@@ -1981,7 +1981,7 @@
   },
   "https://www.jobup.ch/en/jobs/detail/75a196b2-9e73-4437-91e8-e32c7efc2950/": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "org": "Schweizer Paraplegiker-Zentrum Nottwil (Sportmedizin / NLZ)",
     "role": "Performance Experte/-in Sportmedizin (80%, Trainingsprogramme mit NLZ-Team)",
     "url": "https://www.jobup.ch/en/jobs/detail/75a196b2-9e73-4437-91e8-e32c7efc2950/",
@@ -1990,11 +1990,20 @@
   },
   "https://www.jobup.ch/en/jobs/detail/fe4acb20-f62b-42b9-a757-ec0f6917510f/": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "org": "Internationale Sportorganisation (Arbeitgeber in Inserat nicht genannt)",
     "role": "Data Analyst (medizinische Datenplattform, Bachelor Health/Sports Science o.ä.)",
     "url": "https://www.jobup.ch/en/jobs/detail/fe4acb20-f62b-42b9-a757-ec0f6917510f/",
     "ort": "Nyon, CH",
+    "status": "ungeprüft"
+  },
+  "https://www.jobup.ch/en/jobs/detail/d4abf432-4f2e-4262-a389-5516d5f79829": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "org": "REHAB Basel",
+    "role": "Praktikum Sporttherapie 100% (Neurorehabilitation, 4 Monate)",
+    "url": "https://www.jobup.ch/en/jobs/detail/d4abf432-4f2e-4262-a389-5516d5f79829",
+    "ort": "Basel, CH",
     "status": "ungeprüft"
   }
 }
